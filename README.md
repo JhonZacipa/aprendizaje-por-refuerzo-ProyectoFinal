@@ -93,3 +93,9 @@ recompensa cuando llega a la 7,7 super positiva
 
 
 
+
+https://github.com/user-attachments/assets/39d599f8-6247-43a6-ab12-9528ba72a32b
+
+
+
+
